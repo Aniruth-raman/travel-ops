@@ -1,0 +1,7 @@
+node_modules/
+.env
+config/trip.json
+data/cache/*
+!data/cache/.gitkeep
+reports/*.md
+!reports/.gitkeep

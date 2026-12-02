@@ -1,0 +1,17 @@
+{
+  "name": "travel-ops",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Plan the best multi-stop itinerary from free map, OSM and rail APIs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "init": "node init.mjs",
+    "plan": "node plan.mjs",
+    "doctor": "node doctor.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\""
+  }
+}

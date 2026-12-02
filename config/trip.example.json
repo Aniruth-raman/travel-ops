@@ -1,0 +1,17 @@
+{
+  "name": "Tamil Nadu coast loop",
+  "start": "Chennai",
+  "end": "Chennai",
+  "places": [
+    "Mahabalipuram",
+    "Puducherry",
+    "Thanjavur",
+    "Madurai",
+    "Rameswaram"
+  ],
+  "depart": "2026-12-10T07:00:00+05:30",
+  "timezone": "Asia/Kolkata",
+  "rail": {
+    "minKm": 120
+  }
+}
